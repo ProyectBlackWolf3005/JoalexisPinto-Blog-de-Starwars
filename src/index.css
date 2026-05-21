@@ -1,0 +1,180 @@
+body {
+    margin: 0;
+    background-color: #111;
+    color: #f5f5f5;
+}
+
+/* Mantiene el footer al final de la pantalla. */
+.app-layout {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.main-content {
+    flex: 1;
+}
+
+.navbar {
+    border-bottom: 1px solid #2a2a2a;
+}
+
+.navbar-logo {
+    width: 90px;
+    height: auto;
+}
+
+.page-title {
+    color: #ffc107;
+    font-weight: 700;
+}
+
+.section-title {
+    color: #dc3545;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+/* Permite navegar las tarjetas de forma horizontal. */
+.card-scroll {
+    display: flex;
+    gap: 1.25rem;
+    overflow-x: auto;
+    padding-bottom: 1rem;
+}
+
+.card-scroll::-webkit-scrollbar {
+    height: 8px;
+}
+
+.card-scroll::-webkit-scrollbar-thumb {
+    background-color: #555;
+    border-radius: 10px;
+}
+
+.star-card {
+    min-width: 18rem;
+    max-width: 18rem;
+    background-color: #1f1f1f;
+    color: #f5f5f5;
+    border: 1px solid #333;
+    flex: 0 0 auto;
+}
+
+.star-card-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    background-color: #333;
+}
+
+.card-title {
+    min-height: 48px;
+}
+
+.favorite-btn {
+    border: 1px solid #ffc107;
+    color: #ffc107;
+    background-color: transparent;
+}
+
+.favorite-btn:hover,
+.favorite-active {
+    background-color: #ffc107;
+    color: #111;
+}
+
+.detail-card,
+.detail-item {
+    background-color: #1f1f1f;
+    border: 1px solid #333;
+    border-radius: 8px;
+}
+
+.detail-card {
+    padding: 2rem;
+}
+
+.detail-info p {
+    color: #ccc;
+}
+
+.detail-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 1rem;
+}
+
+.detail-item {
+    padding: 1rem;
+}
+
+.detail-item h5 {
+    color: #dc3545;
+}
+
+.detail-item p {
+    color: #f5f5f5;
+    word-break: break-word;
+}
+
+.footer {
+    background-color: #000;
+    border-top: 1px solid #2a2a2a;
+}
+
+/* Ajustes para pantallas pequeñas. */
+@media (max-width: 768px) {
+    .navbar .container {
+        flex-wrap: nowrap;
+        justify-content: space-between;
+    }
+
+    .navbar-logo {
+        width: 70px;
+    }
+
+    .page-title {
+        font-size: 1.75rem;
+    }
+
+    .section-title {
+        font-size: 1.25rem;
+    }
+
+    .star-card {
+        min-width: 10rem;
+        max-width: 10rem;
+    }
+
+    .star-card-img {
+        height: 110px;
+    }
+
+    .card-title {
+        min-height: 36px;
+        font-size: 0.8rem;
+    }
+
+    .card-body {
+        padding: 0.75rem;
+    }
+
+    .card-body .btn {
+        font-size: 0.75rem;
+        padding: 0.25rem 0.5rem;
+    }
+
+    .detail-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .detail-card {
+        padding: 1.25rem;
+    }
+
+    .dropdown-menu {
+        max-width: 260px;
+        word-break: break-word;
+    }
+}
